@@ -131,3 +131,13 @@ websockify/            WebSocket 到 TCP 代理
 ## 外部资源
 
 项目历史上发布过 CN-IsardVDI ISO 和 Docker 镜像资源。外部下载地址、账号和密码可能随版本变化，部署时应以实际配置和发布说明为准，不应将 README 中的示例凭据用于生产环境。
+
+## 许可与来源
+
+本项目是基于 [IsardVDI](https://github.com/isard-vdi/isard) 改造的中文云桌面平台，属于衍生作品，因此沿用上游的 **GNU AGPL-3.0** 许可（见 `LICENSE`）。
+
+- 上游项目：IsardVDI（AGPL-3.0）
+- 本仓库的修改与新增内容：中文化前端、CN-IsardVDI 镜像构建与部署脚本、Docker Compose 组织方式等
+- 依据 AGPL-3.0，任何分发或通过网络提供本服务的行为，都必须以同等许可开放对应的完整源代码。
+
+使用前请确认你的部署场景与 AGPL-3.0 的义务相容；如需闭源商用，须先与上游权利人确认。
