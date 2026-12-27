@@ -1,0 +1,65 @@
+{
+  "start": "{\"id\": \"9ac1cc44-0ce1-4832-872a-eab96a79afa9\"}",
+  "timeline": [
+    {
+      "t": 0,
+      "state": "Starting",
+      "detail": "\"Ready to Start\""
+    },
+    {
+      "t": 1,
+      "state": "Started",
+      "detail": "\"Event received: Booted\""
+    }
+  ],
+  "viewers": {
+    "browser-vnc": {
+      "status": 200,
+      "body": {
+        "kind": "browser",
+        "protocol": "vnc",
+        "viewer": "https://server-thinkstation-p360-tower.tailf55364.ts.net:19443/viewer/noVNC?cookie=eyJ3ZWJfdmlld2VyIjogeyJ2bU5hbWUiOiAiYWNjZXB0YW5jZS1kZW1vIiwgInZtSG9zdCI6ICJpc2FyZC1oeXBlcnZpc29yIiwgInZtUG9ydCI6ICI1OTAyIiwgImhvc3QiOiAic2VydmVyLXRoaW5rc3RhdGlvbi1wMzYwLXRvd2VyLnRhaWxmNTUzNjQudHMubmV0IiwgInBvcnQiOiAiMTk0NDMiLCAidG9rZW4iOiAiZW1SaHdlUmQ5SnZQWnJxMEVDazNEdFh3RHpPYXdyUW4iLCAiZXhwIjogMTc5ODM5NzEwMS43NzA3MjF9fQ==",
+        "urlp": "https://server-thinkstation-p360-tower.tailf55364.ts.net:19443/viewer/noVNC/?vmName=acceptance-demo&vmHost=isard-hypervisor&host=server-thinkstation-p360-tower.tailf55364.ts.net&port=19443&vmPort=5902&passwd=emRhweRd9JvPZrq0ECk3DtXwDzOawrQn",
+        "cookie": "eyJ3ZWJfdmlld2VyIjogeyJ2bU5hbWUiOiAiYWNjZXB0YW5jZS1kZW1vIiwgInZtSG9zdCI6ICJpc2FyZC1oeXBlcnZpc29yIiwgInZtUG9ydCI6ICI1OTAyIiwgImhvc3QiOiAic2VydmVyLXRoaW5rc3RhdGlvbi1wMzYwLXRvd2VyLnRhaWxmNTUzNjQudHMubmV0IiwgInBvcnQiOiAiMTk0NDMiLCAidG9rZW4iOiAiZW1SaHdlUmQ5SnZQWnJxMEVDazNEdFh3RHpPYXdyUW4iLCAiZXhwIjogMTc5ODM5NzEwMS43NzA3MjF9fQ==",
+        "values": {
+          "vmName": "acceptance-demo",
+          "vmHost": "isard-hypervisor",
+          "vmPort": "5902",
+          "host": "server-thinkstation-p360-tower.tailf55364.ts.net",
+          "port": "19443",
+          "token": "emRhweRd9JvPZrq0ECk3DtXwDzOawrQn",
+          "exp": 1798397101.770721
+        }
+      }
+    },
+    "browser-spice": {
+      "status": 200,
+      "body": {
+        "kind": "browser",
+        "protocol": "spice",
+        "viewer": "https://server-thinkstation-p360-tower.tailf55364.ts.net:19443/viewer/spice-web-client/",
+        "urlp": "https://server-thinkstation-p360-tower.tailf55364.ts.net:19443/viewer/spice-web-client/?vmName=acceptance-demo&vmHost=isard-hypervisor&host=server-thinkstation-p360-tower.tailf55364.ts.net&vmPort=19443&passwd=emRhweRd9JvPZrq0ECk3DtXwDzOawrQn",
+        "cookie": "eyJ3ZWJfdmlld2VyIjogeyJ2bU5hbWUiOiAiYWNjZXB0YW5jZS1kZW1vIiwgInZtSG9zdCI6ICJpc2FyZC1oeXBlcnZpc29yIiwgInZtUG9ydCI6ICI1OTAwIiwgImhvc3QiOiAic2VydmVyLXRoaW5rc3RhdGlvbi1wMzYwLXRvd2VyLnRhaWxmNTUzNjQudHMubmV0IiwgInBvcnQiOiAiMTk0NDMiLCAidG9rZW4iOiAiZW1SaHdlUmQ5SnZQWnJxMEVDazNEdFh3RHpPYXdyUW4ifX0=",
+        "values": {
+          "vmName": "acceptance-demo",
+          "vmHost": "isard-hypervisor",
+          "vmPort": "5900",
+          "host": "server-thinkstation-p360-tower.tailf55364.ts.net",
+          "port": "19443",
+          "token": "emRhweRd9JvPZrq0ECk3DtXwDzOawrQn"
+        }
+      }
+    },
+    "file-spice": {
+      "status": 200,
+      "body": {
+        "kind": "file",
+        "protocol": "spice",
+        "name": "isard-spice",
+        "ext": "vv",
+        "mime": "application/x-virt-viewer",
+        "content": "[virt-viewer]\n        type=spice\n        proxy=http://server-thinkstation-p360-tower.tailf55364.ts.net:19080\n        host=isard-hypervisor\n        password=emRhweRd9JvPZrq0ECk3DtXwDzOawrQn\n        tls-port=5901\n        fullscreen=0\n        title=acceptance-demo (TLS):%d - Prem SHIFT+F12 per sortir\n        enable-smartcard=0\n        enable-usb-autoshare=1\n        delete-this-file=1\n        usb-filter=-1,-1,-1,-1,0\n        tls-ciphers=DEFAULT\n        host-subject=CN=*.localdomain\n        ca=-----BEGIN CERTIFICATE-----\\nMIIDfTCCAmWgAwIBAgIURs1+Vk8+MRxq2kYoNKF03j5VHb4wDQYJKoZIhvcNAQEL\\nBQAwTTELMAkGA1UEBhMCQ0ExEjAQBgNVBAcMCUJhcmNlbG9uYTEUMBIGA1UECgwL\\nbG9jYWxkb21haW4xFDASBgNVBAMMC2xvY2FsZG9tYWluMCAXDTI2MTIyNzE0MTMx\\nMVoYDzIwNTQwNTEzMTQxMzExWjBNMQswCQYDVQQGEwJDQTESMBAGA1UEBwwJQmFy\\nY2Vsb25hMRQwEgYDVQQKDAtsb2NhbGRvbWFpbjEUMBIGA1UEAwwLbG9jYWxkb21h\\naW4wggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQC8LSvp8FvXUDmV8eTf\\nN1F+88YJFlsDexkpiFJ2FWq2rmXWS99PdyjdpeUt4qwiCLiV5hNwkDFOS/Btsyn6\\nDEYgqrwIX3iedGhMmf55iLXe9mHkF+IQcDBx6Xb4ZjARpoM1pyOnp2xiU1AhoFg0\\neMkKtdkV73WPvPYfePI/cI9R65QmVxWCLnqRHK5fIcndieEoDJPGrUvTIuCiVgTc\\nSb2Q2hqfYsy791S/RBiPhFAiXURcACsEqpuXFBofjn4Muu2WYsvkeOiJBtKz1ApJ\\nFT9nynD2gdtHVVrhhujnd/gIs+0Ydz/JZSCmKTqbRD7+SaZ/rcc/d8Ae1yD7K9HR\\nfmUbAgMBAAGjUzBRMB0GA1UdDgQWBBRt57uLzutiQ35fg2vOjYRO3Lk+NDAfBgNV\\nHSMEGDAWgBRt57uLzutiQ35fg2vOjYRO3Lk+NDAPBgNVHRMBAf8EBTADAQH/MA0G\\nCSqGSIb3DQEBCwUAA4IBAQATmlvDccTkXEFqqhJ9tiQPmq1Tyet3mZSmbXTusxUP\\nPIg7UxcKEMdsMxh7QYXabKJRgv7MPtaQShJdmsmMlw9CQE3tFEgtHKduC1KnmMxP\\n09zxUSq9Z2ReVPUGnb/6lk6op3P0wipNTnoQxRquS3ZJmYa74hwfNik7XdNiPQ5i\\ni2uWFiUB3hkyMvD70/zoxVRPmH0Acm5sAdsQWC9t3j9rkQ4TxkzIEtH/7qGXPSGX\\nEGvYpTHQQlRzOMv+uKsnSl5nMTDpzMAWXf4HkcNAdWg+JV//8yB+KVUnvoAte98z\\nfvKIWTZgimpaOdLciE/Tw+ebbmxTDqPI7TT2tDS9mJV3\\n-----END CERTIFICATE-----\\n\n        toggle-fullscreen=shift+f11\n        release-cursor=shift+f12\n        secure-attention=ctrl+alt+end\n        secure-channels=main;inputs;cursor;playback;record;display;usbredir;smartcard"
+      }
+    }
+  }
+}

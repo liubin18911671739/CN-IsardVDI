@@ -1,0 +1,24 @@
+=== PROMETHEUS TARGETS ===
+{"status":"success","data":{"activeTargets":[{"discoveredLabels":{"__address__":"localhost:9090","__metrics_path__":"/metrics","__scheme__":"http","__scrape_interval__":"15s","__scrape_timeout__":"10s","job":"prometheus"},"labels":{"instance":"localhost:9090","job":"prometheus"},"scrapePool":"prometheus","scrapeUrl":"http://localhost:9090/metrics","globalUrl":"http://94a357e9b5a6:9090/metrics","lastError":"","lastScrape":"2026-12-27T23:02:55.78846438+08:00","lastScrapeDuration":0.009656005,"health":"up","scrapeInterval":"15s","scrapeTimeout":"10s"}],"droppedTargets":[]}}
+=== LOKI READY ===
+Ingester not ready: waiting for 15s after being ready
+
+=== LOKI LABELS ===
+{"status":"success","data":["container_id","container_name","domain","filename","image_id","image_name","job","stream"]}
+
+=== HYPERVISOR STATUS ===
+2026-12-27 14:53:53.370+0000: 110: error : virNetSocketReadWire:1790 : End of file while reading data: I/O error
+2026-12-27 14:53:53.370+0000: 110: error : virNetSocketReadWire:1790 : End of file while reading data: I/O error
+2026-12-27 14:53:53.370+0000: 110: error : virNetSocketReadWire:1790 : End of file while reading data: I/O error
+=== DB RUNTIME ===
+users 1
+categories 1
+groups 1
+domains 2
+media 1
+hypervisors 1
+hypervisors_pools 1
+config 1
+DOMAIN template acceptance-template Stopped "Template created, ready to create domains from this template"
+DOMAIN desktop acceptance-demo Stopped "Template created from this domain, now domain is ready to start again"
+MEDIA acceptance-tinycore iso Downloaded 100

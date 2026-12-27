@@ -1,0 +1,50 @@
+=== FINAL COMPOSE PS ===
+NAME                        STATUS                    PORTS
+isard-api                   Up 3 minutes (healthy)    
+isard-authentication        Up 43 minutes             
+isard-db                    Up 50 minutes (healthy)   8080/tcp, 28015/tcp, 29015/tcp
+isard-engine                Up 9 minutes (healthy)    
+isard-grafana               Up 44 minutes             3000/tcp
+isard-grafana-agent         Up 40 minutes             
+isard-guac                  Up 50 minutes             4567/tcp
+isard-hypervisor            Up 18 minutes             
+isard-loki                  Up 44 minutes             3100/tcp
+isard-portal                Up 33 minutes             0.0.0.0:19080->80/tcp, [::]:19080->80/tcp, 0.0.0.0:19443->443/tcp, [::]:19443->443/tcp, 0.0.0.0:19999->9999/tcp, [::]:19999->9999/tcp
+isard-prometheus            Up 50 minutes             9090/tcp
+isard-scheduler             Up 48 minutes (healthy)   
+isard-squid                 Up 44 minutes             
+isard-static                Up 50 minutes             80/tcp
+isard-stats-cadvisor        Up 44 minutes (healthy)   8080/tcp
+isard-stats-go              Up 43 minutes             
+isard-stats-node-exporter   Up 50 minutes             
+isard-stats-rethinkdb       Up 44 minutes             
+isard-vpn                   Up 43 minutes             0.0.0.0:443->443/udp, [::]:443->443/udp, 0.0.0.0:4443->4443/udp, [::]:4443->4443/udp
+isard-webapp                Up 37 minutes (healthy)   5000/tcp
+isard-websockify            Up 44 minutes             
+=== IMAGES ===
+cecd/api                                      main                   f31cec1c7e7d   3 years ago     368MB
+cecd/authentication                           main                   2ccaf8c8a98b   3 years ago     27.8MB
+cecd/db                                       main                   3d0917b77198   3 years ago     446MB
+cecd/engine                                   main                   b529da596255   3 years ago     581MB
+cecd/grafana                                  main                   9c6972004fdb   3 years ago     318MB
+cecd/guac                                     main                   77da51bcd79a   3 years ago     13.1MB
+cecd/hypervisor                               main                   e96cbb2cdeec   3 years ago     956MB
+cecd/monitor-proxy                            main                   06d1b9389c2a   3 years ago     91.1MB
+cecd/portal                                   main                   00699b1bd80e   3 years ago     96.9MB
+cecd/rdpgw                                    main                   aa85ab944274   3 years ago     21.6MB
+cecd/scheduler                                main                   1b642759d95d   3 years ago     339MB
+cecd/squid                                    main                   e54317a57624   3 years ago     14.9MB
+cecd/static                                   main                   e3b3f49662c6   3 years ago     66.1MB
+cecd/stats-go                                 main                   b2f5da190092   3 years ago     81.2MB
+cecd/stats-rethinkdb                          main                   d870eff8f7a3   3 years ago     19.5MB
+cecd/storage                                  main                   336ab37b463f   3 years ago     1.23GB
+cecd/vpn                                      main                   e1443e3b0bea   3 years ago     581MB
+cecd/webapp                                   main                   ab3799f03d91   3 years ago     515MB
+cecd/websockify                               main                   61d83bc7b3ed   3 years ago     13.7MB
+REPOSITORY                                    TAG                    IMAGE ID       CREATED         SIZE
+=== DISK ===
+文件系统        大小  已用  可用 已用% 挂载点
+/dev/nvme0n1p2  938G  755G  136G   85% /
+/dev/sda1       3.6T  3.3T  187G   95% /data
+=== SYSTEM ===
+ 23:02:58 up 252 days,  3:55, 21 users,  load average: 4.24, 4.73, 6.27

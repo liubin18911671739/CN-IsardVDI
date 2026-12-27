@@ -1,0 +1,549 @@
+{
+  "create": {
+    "status": 200,
+    "body": "[{\"accessed\": 1798382316, \"allowed\": {\"categories\": false, \"groups\": false, \"roles\": false, \"users\": false}, \"category\": \"default\", \"description\": \"Acceptance test ISO\", \"detail\": \"downloading in hypervisor: isard-hypervisor\", \"group\": \"default-default\", \"hypervisors_pools\": [\"default\"], \"icon\": \"fa-circle-o\", \"id\": \"25716772-2bc3-45db-a0c2-5a3f1869f0a5\", \"kind\": \"iso\", \"name\": \"acceptance-tinycore\", \"path\": \"default/default-default/local/admin-admin/acceptance-tinycore\", \"path_downloaded\": \"/isard/media/25716772-2bc3-45db-a0c2-5a3f1869f0a5.iso\", \"progress\": {\"received\": \"0\", \"received_percent\": 0, \"speed_current\": \"0\", \"speed_download_average\": \"0\", \"speed_upload_average\": \"0\", \"time_left\": \"--:--:--\", \"time_spent\": \"--:--:--\", \"time_total\": \"--:--:--\", \"total\": \"0\", \"total_percent\": 0, \""
+  },
+  "mid": "25716772-2bc3-45db-a0c2-5a3f1869f0a5",
+  "timeline": [
+    {
+      "t": 0,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 1,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 2,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 3,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 4,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 5,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 6,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 7,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 8,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 9,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 10,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 11,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 12,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 13,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 14,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 15,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 16,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 17,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 18,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 19,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 20,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 21,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 22,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 23,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 24,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 25,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 26,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 27,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 28,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    },
+    {
+      "t": 29,
+      "status": "Downloading",
+      "progress": {
+        "received": "0",
+        "received_percent": 0,
+        "speed_current": "0",
+        "speed_download_average": "0",
+        "speed_upload_average": "0",
+        "time_left": "--:--:--",
+        "time_spent": "--:--:--",
+        "time_total": "--:--:--",
+        "total": "0",
+        "total_percent": 0,
+        "xferd": "0",
+        "xferd_percent": "0"
+      }
+    }
+  ]
+}

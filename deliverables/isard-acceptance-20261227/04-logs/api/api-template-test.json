@@ -1,0 +1,12 @@
+{
+  "stop_state": "Shutting-down",
+  "state_after_force": "Stopped",
+  "create_template": {
+    "status": 200,
+    "body": "{\"id\": \"074e638c-f62a-45c7-a6fb-c26e0219971f\"}"
+  },
+  "list_templates": {
+    "status": 200,
+    "body": "[]"
+  }
+}

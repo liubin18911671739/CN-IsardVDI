@@ -1,0 +1,88 @@
+{
+  "create": {
+    "status": 200,
+    "body": "{\"id\": \"4a84ee53-92dc-45ed-aab1-eeea1ec4bad4\"}"
+  },
+  "desktops": [
+    {
+      "id": "9ac1cc44-0ce1-4832-872a-eab96a79afa9",
+      "name": "acceptance-demo",
+      "state": "Stopped",
+      "type": "persistent",
+      "template": "9a576476-f6a3-4fb3-bbd1-0192508309db",
+      "viewers": [
+        "browser-vnc",
+        "file-spice"
+      ],
+      "icon": "fa-circle-o",
+      "image": {
+        "id": "28.jpg",
+        "type": "stock",
+        "url": "/assets/img/desktops/stock/28.jpg"
+      },
+      "description": "Acceptance demo desktop from TinyCore ISO",
+      "ip": null,
+      "progress": null,
+      "editable": true,
+      "scheduled": {
+        "shutdown": false
+      },
+      "server": false,
+      "accessed": null,
+      "desktop_size": 16384,
+      "tag": false,
+      "visible": false,
+      "user": "local-default-admin-admin",
+      "user_name": "Administrator",
+      "group": "default-default",
+      "group_name": "Default",
+      "category": "default",
+      "category_name": "Default",
+      "reservables": null,
+      "needs_booking": false,
+      "next_booking_start": null,
+      "next_booking_end": null,
+      "booking_id": false
+    },
+    {
+      "id": "4a84ee53-92dc-45ed-aab1-eeea1ec4bad4",
+      "name": "acceptance-from-template",
+      "state": "Stopped",
+      "type": "persistent",
+      "template": "9a576476-f6a3-4fb3-bbd1-0192508309db",
+      "viewers": [
+        "browser-vnc",
+        "file-spice"
+      ],
+      "icon": "fa-circle-o",
+      "image": {
+        "id": "47.jpg",
+        "type": "stock",
+        "url": "/assets/img/desktops/stock/47.jpg"
+      },
+      "description": "Acceptance desktop created from template",
+      "ip": null,
+      "progress": null,
+      "editable": true,
+      "scheduled": {
+        "shutdown": false
+      },
+      "server": false,
+      "accessed": null,
+      "desktop_size": 16384,
+      "tag": false,
+      "visible": false,
+      "user": "local-default-admin-admin",
+      "user_name": "Administrator",
+      "group": "default-default",
+      "group_name": "Default",
+      "category": "default",
+      "category_name": "Default",
+      "reservables": null,
+      "needs_booking": false,
+      "next_booking_start": null,
+      "next_booking_end": null,
+      "booking_id": false
+    }
+  ]
+}

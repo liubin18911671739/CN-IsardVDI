@@ -1,0 +1,561 @@
+{
+  "did": "9ac1cc44-0ce1-4832-872a-eab96a79afa9",
+  "steps": [
+    {
+      "label": "before_start",
+      "desktop": {
+        "id": "9ac1cc44-0ce1-4832-872a-eab96a79afa9",
+        "name": "acceptance-demo",
+        "state": "Stopped",
+        "type": "persistent",
+        "template": null,
+        "viewers": [
+          "browser-vnc",
+          "file-spice"
+        ],
+        "icon": "fa-circle-o",
+        "image": {
+          "id": "28.jpg",
+          "type": "stock",
+          "url": "/assets/img/desktops/stock/28.jpg"
+        },
+        "description": "Acceptance demo desktop from TinyCore ISO",
+        "ip": null,
+        "progress": null,
+        "editable": true,
+        "scheduled": {
+          "shutdown": false
+        },
+        "server": false,
+        "accessed": null,
+        "desktop_size": 16384,
+        "tag": false,
+        "visible": false,
+        "user": "local-default-admin-admin",
+        "user_name": "Administrator",
+        "group": "default-default",
+        "group_name": "Default",
+        "category": "default",
+        "category_name": "Default",
+        "reservables": null,
+        "needs_booking": false,
+        "next_booking_start": null,
+        "next_booking_end": null,
+        "booking_id": false
+      },
+      "webapp": {
+        "accessed": 1798382579,
+        "category": "default",
+        "create_dict": {
+          "create_from_virt_install_xml": "win10Virtio",
+          "hardware": {
+            "boot_order": [
+              "iso"
+            ],
+            "disk_bus": "default",
+            "disks": [
+              {
+                "storage_id": "8c3f4eb8-a37d-4502-8212-8e662914faa4"
+              }
+            ],
+            "floppies": [],
+            "graphics": [
+              "default"
+            ],
+            "interfaces": [
+              "default"
+            ],
+            "interfaces_mac": [
+              "52:54:00:4d:91:fa"
+            ],
+            "isos": [
+              {
+                "id": "25716772-2bc3-45db-a0c2-5a3f1869f0a5"
+              }
+            ],
+            "memory": 2097152,
+            "vcpus": 1,
+            "videos": [
+              "default"
+            ],
+            "virtualization_nested": false
+          },
+          "macs": {
+            "default": "52:54:00:4d:91:fa"
+          },
+          "personal_vlans": false
+        },
+        "description": "Acceptance demo desktop from TinyCore ISO",
+        "detail": "\"Ready to Start\"",
+        "disks_info": [
+          {
+            "actual-size": 16384,
+            "cluster-size": 4096,
+            "dirty-flag": false,
+            "filename": "/isard/groups/8c3f4eb8-a37d-4502-8212-8e662914faa4.qcow2",
+            "format": "qcow2",
+            "format-specific": {
+              "data": {
+                "compat": "1.1",
+                "compression-type": "zlib",
+                "corrupt": false,
+                "extended-l2": false,
+                "lazy-refcounts": false,
+                "refcount-bits": 16
+              },
+              "type": "qcow2"
+            },
+            "virtual-size": 1073741824
+          }
+        ],
+        "favourite_hyp": false,
+        "forced_hyp": false,
+        "group": "default-default",
+        "guest_properties": {
+          "credentials": {
+            "password": "pirineus",
+            "username": "isard"
+          },
+          "fullscreen": false,
+          "viewers": {
+            "browser_vnc": {
+              "options": null
+            },
+            "file_spice": {
+              "options": null
+            }
+          }
+        },
+        "hardware": {
+          "boot_menu_enable": [],
+          "boot_order": [
+            "cdrom"
+          ],
+          "cdroms": [
+            {
+              "dev": "sda",
+              "file": "/isard/media/25716772-2bc3-45db-a0c2-5a3f1869f0a5.iso"
+            }
+          ],
+          "currentMemory": 2097152,
+          "currentMemory_unit": "KiB",
+          "disks": [
+            {
+              "bus": "virtio",
+              "dev": "vda",
+              "file": "/isard/groups/8c3f4eb8-a37d-4502-8212-8e662914faa4.qcow2",
+              "type": "qcow2"
+            }
+          ],
+          "floppies": [],
+          "graphics": {
+            "defaultMode": "any",
+            "type": "spice"
+          },
+          "interfaces": [
+            {
+              "mac": "52:54:00:4d:91:fa",
+              "model": "virtio",
+              "net": "default",
+              "qos": null,
+              "type": "network"
+            }
+          ],
+          "isos": [
+            {
+              "path": "/isard/media/25716772-2bc3-45db-a0c2-5a3f1869f0a5.iso"
+            }
+          ],
+          "machine": "pc-i440fx-2.8",
+          "memory": 2097152,
+          "memory_unit": "KiB",
+          "name": "9ac1cc44-0ce1-4832-872a-eab96a79afa9",
+          "uuid": "00b27b8e-75b8-4365-b52e-edebaf0872fc",
+          "vcpus": 1,
+          "video": {
+            "heads": "1",
+            "ram": "65536",
+            "type": "qxl",
+            "vgamem": "16384",
+            "vram": "65536"
+          }
+        },
+        "hardware_from_xml": {
+          "boot_menu_enable": [],
+          "boot_order": [
+            "cdrom"
+          ],
+          "cdroms": [
+            {
+              "dev": "sda",
+              "file": "/isard/media/25716772-2bc3-45db-a0c2-5a3f1869f0a5.iso"
+            }
+          ],
+          "currentMemory": 2097152,
+          "currentMemory_unit": "KiB",
+          "disks": [
+            {
+              "bus": "virtio",
+              "dev": "vda",
+              "file": "/isard/groups/8c3f4eb8-a37d-4502-8212-8e662914faa4.qcow2",
+              "type": "qcow2"
+            }
+          ],
+          "graphics": {
+            "defaultMode": null,
+            "type": "spice"
+          },
+          "interfaces": [
+            {
+              "mac": "52:54:00:4d:91:fa",
+              "model": "virtio",
+              "net": "default",
+              "qos": null,
+              "type": "network"
+            }
+          ],
+          "machine": "pc-i440fx-2.8",
+          "memory": 2097152,
+          "memory_unit": "KiB",
+          "name": "9ac1cc44-0ce1-4832-872a-eab96a79afa9",
+          "uuid": "00b27b8e-75b8-4365-b52e-edebaf0872fc",
+          "vcpus": 1,
+          "video": {
+            "heads": "1",
+            "ram": "65536",
+            "type": "qxl",
+            "vgamem": "16384",
+            "vram": "65536"
+          }
+        },
+        "hyp_started": false,
+        "hypervisors_pools": [
+          "default"
+        ],
+        "icon": "fa-circle-o",
+        "id": "9ac1cc44-0ce1-4832-872a-eab96a79afa9",
+        "image": {
+          "id": "28.jpg",
+          "type": "stock",
+          "url": "/assets/img/desktops/stock/28.jpg"
+        },
+        "kind": "desktop",
+        "last_hyp_id": "isard-hypervisor-102",
+        "name": "acceptance-demo",
+        "os": "win",
+        "persistent": true,
+        "server": false,
+        "status": "Stopped",
+        "tag": false,
+        "tag_name": false,
+        "tag_visible": false,
+        "user": "local-default-admin-admin",
+        "username": "admin"
+      }
+    },
+    {
+      "label": "after_start",
+      "desktop": {
+        "id": "9ac1cc44-0ce1-4832-872a-eab96a79afa9",
+        "name": "acceptance-demo",
+        "state": "Started",
+        "type": "persistent",
+        "template": null,
+        "viewers": [
+          "browser-vnc",
+          "file-spice"
+        ],
+        "icon": "fa-circle-o",
+        "image": {
+          "id": "28.jpg",
+          "type": "stock",
+          "url": "/assets/img/desktops/stock/28.jpg"
+        },
+        "description": "Acceptance demo desktop from TinyCore ISO",
+        "ip": null,
+        "progress": null,
+        "editable": true,
+        "scheduled": {
+          "shutdown": false
+        },
+        "server": false,
+        "accessed": null,
+        "desktop_size": 16384,
+        "tag": false,
+        "visible": false,
+        "user": "local-default-admin-admin",
+        "user_name": "Administrator",
+        "group": "default-default",
+        "group_name": "Default",
+        "category": "default",
+        "category_name": "Default",
+        "reservables": null,
+        "needs_booking": false,
+        "next_booking_start": null,
+        "next_booking_end": null,
+        "booking_id": false
+      },
+      "webapp": {
+        "accessed": 1798382592,
+        "category": "default",
+        "create_dict": {
+          "create_from_virt_install_xml": "win10Virtio",
+          "hardware": {
+            "boot_order": [
+              "iso"
+            ],
+            "disk_bus": "default",
+            "disks": [
+              {
+                "storage_id": "8c3f4eb8-a37d-4502-8212-8e662914faa4"
+              }
+            ],
+            "floppies": [],
+            "graphics": [
+              "default"
+            ],
+            "interfaces": [
+              "default"
+            ],
+            "interfaces_mac": [
+              "52:54:00:4d:91:fa"
+            ],
+            "isos": [
+              {
+                "id": "25716772-2bc3-45db-a0c2-5a3f1869f0a5"
+              }
+            ],
+            "memory": 2097152,
+            "vcpus": 1,
+            "videos": [
+              "default"
+            ],
+            "virtualization_nested": false
+          },
+          "macs": {
+            "default": "52:54:00:4d:91:fa"
+          },
+          "personal_vlans": false
+        },
+        "description": "Acceptance demo desktop from TinyCore ISO",
+        "detail": "\"Event received: Booted\"",
+        "disks_info": [
+          {
+            "actual-size": 16384,
+            "cluster-size": 4096,
+            "dirty-flag": false,
+            "filename": "/isard/groups/8c3f4eb8-a37d-4502-8212-8e662914faa4.qcow2",
+            "format": "qcow2",
+            "format-specific": {
+              "data": {
+                "compat": "1.1",
+                "compression-type": "zlib",
+                "corrupt": false,
+                "extended-l2": false,
+                "lazy-refcounts": false,
+                "refcount-bits": 16
+              },
+              "type": "qcow2"
+            },
+            "virtual-size": 1073741824
+          }
+        ],
+        "favourite_hyp": false,
+        "forced_hyp": false,
+        "group": "default-default",
+        "guest_properties": {
+          "credentials": {
+            "password": "pirineus",
+            "username": "isard"
+          },
+          "fullscreen": false,
+          "viewers": {
+            "browser_vnc": {
+              "options": null
+            },
+            "file_spice": {
+              "options": null
+            }
+          }
+        },
+        "hardware": {
+          "boot_menu_enable": [],
+          "boot_order": [
+            "cdrom"
+          ],
+          "cdroms": [
+            {
+              "dev": "sda",
+              "file": "/isard/media/25716772-2bc3-45db-a0c2-5a3f1869f0a5.iso"
+            }
+          ],
+          "currentMemory": 2097152,
+          "currentMemory_unit": "KiB",
+          "disks": [
+            {
+              "bus": "virtio",
+              "dev": "vda",
+              "file": "/isard/groups/8c3f4eb8-a37d-4502-8212-8e662914faa4.qcow2",
+              "type": "qcow2"
+            }
+          ],
+          "floppies": [],
+          "graphics": {
+            "defaultMode": "any",
+            "type": "spice"
+          },
+          "interfaces": [
+            {
+              "mac": "52:54:00:4d:91:fa",
+              "model": "virtio",
+              "net": "default",
+              "qos": null,
+              "type": "network"
+            }
+          ],
+          "isos": [
+            {
+              "path": "/isard/media/25716772-2bc3-45db-a0c2-5a3f1869f0a5.iso"
+            }
+          ],
+          "machine": "pc-i440fx-2.8",
+          "memory": 2097152,
+          "memory_unit": "KiB",
+          "name": "9ac1cc44-0ce1-4832-872a-eab96a79afa9",
+          "uuid": "00b27b8e-75b8-4365-b52e-edebaf0872fc",
+          "vcpus": 1,
+          "video": {
+            "heads": "1",
+            "ram": "65536",
+            "type": "qxl",
+            "vgamem": "16384",
+            "vram": "65536"
+          }
+        },
+        "hardware_from_xml": {
+          "boot_menu_enable": [],
+          "boot_order": [
+            "cdrom"
+          ],
+          "cdroms": [
+            {
+              "dev": "sda",
+              "file": "/isard/media/25716772-2bc3-45db-a0c2-5a3f1869f0a5.iso"
+            }
+          ],
+          "currentMemory": 2097152,
+          "currentMemory_unit": "KiB",
+          "disks": [
+            {
+              "bus": "virtio",
+              "dev": "vda",
+              "file": "/isard/groups/8c3f4eb8-a37d-4502-8212-8e662914faa4.qcow2",
+              "type": "qcow2"
+            }
+          ],
+          "graphics": {
+            "defaultMode": null,
+            "type": "spice"
+          },
+          "interfaces": [
+            {
+              "mac": "52:54:00:4d:91:fa",
+              "model": "virtio",
+              "net": "default",
+              "qos": null,
+              "type": "network"
+            }
+          ],
+          "machine": "pc-i440fx-2.8",
+          "memory": 2097152,
+          "memory_unit": "KiB",
+          "name": "9ac1cc44-0ce1-4832-872a-eab96a79afa9",
+          "uuid": "00b27b8e-75b8-4365-b52e-edebaf0872fc",
+          "vcpus": 1,
+          "video": {
+            "heads": "1",
+            "ram": "65536",
+            "type": "qxl",
+            "vgamem": "16384",
+            "vram": "65536"
+          }
+        },
+        "hyp_started": "isard-hypervisor-102",
+        "hypervisors_pools": [
+          "default"
+        ],
+        "icon": "fa-circle-o",
+        "id": "9ac1cc44-0ce1-4832-872a-eab96a79afa9",
+        "image": {
+          "id": "28.jpg",
+          "type": "stock",
+          "url": "/assets/img/desktops/stock/28.jpg"
+        },
+        "kind": "desktop",
+        "last_hyp_id": "isard-hypervisor-102",
+        "name": "acceptance-demo",
+        "os": "win",
+        "persistent": true,
+        "scheduled": {
+          "shutdown": false
+        },
+        "server": false,
+        "start_logs_id": "6ab33ea0-e723-4ca5-9382-2d93d79cd31d",
+        "status": "Started",
+        "tag": false,
+        "tag_name": false,
+        "tag_visible": false,
+        "user": "local-default-admin-admin",
+        "username": "admin",
+        "viewer": {
+          "base_port": 5900,
+          "client_addr": false,
+          "client_since": false,
+          "html5_ext_port": "19444",
+          "passwd": "wgaNDjDYbPDSjlKTqsXLZhDwP8CSldyO",
+          "proxy_hyper_host": "isard-hypervisor",
+          "proxy_video": "100.75.203.102",
+          "spice_ext_port": "19081",
+          "static": "100.75.203.102",
+          "tls": {
+            "certificate": "-----BEGIN CERTIFICATE-----\nMIIDfTCCAmWgAwIBAgIURs1+Vk8+MRxq2kYoNKF03j5VHb4wDQYJKoZIhvcNAQEL\nBQAwTTELMAkGA1UEBhMCQ0ExEjAQBgNVBAcMCUJhcmNlbG9uYTEUMBIGA1UECgwL\nbG9jYWxkb21haW4xFDASBgNVBAMMC2xvY2FsZG9tYWluMCAXDTI2MTIyNzE0MTMx\nMVoYDzIwNTQwNTEzMTQxMzExWjBNMQswCQYDVQQGEwJDQTESMBAGA1UEBwwJQmFy\nY2Vsb25hMRQwEgYDVQQKDAtsb2NhbGRvbWFpbjEUMBIGA1UEAwwLbG9jYWxkb21h\naW4wggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQC8LSvp8FvXUDmV8eTf\nN1F+88YJFlsDexkpiFJ2FWq2rmXWS99PdyjdpeUt4qwiCLiV5hNwkDFOS/Btsyn6\nDEYgqrwIX3iedGhMmf55iLXe9mHkF+IQcDBx6Xb4ZjARpoM1pyOnp2xiU1AhoFg0\neMkKtdkV73WPvPYfePI/cI9R65QmVxWCLnqRHK5fIcndieEoDJPGrUvTIuCiVgTc\nSb2Q2hqfYsy791S/RBiPhFAiXURcACsEqpuXFBofjn4Muu2WYsvkeOiJBtKz1ApJ\nFT9nynD2gdtHVVrhhujnd/gIs+0Ydz/JZSCmKTqbRD7+SaZ/rcc/d8Ae1yD7K9HR\nfmUbAgMBAAGjUzBRMB0GA1UdDgQWBBRt57uLzutiQ35fg2vOjYRO3Lk+NDAfBgNV\nHSMEGDAWgBRt57uLzutiQ35fg2vOjYRO3Lk+NDAPBgNVHRMBAf8EBTADAQH/MA0G\nCSqGSIb3DQEBCwUAA4IBAQATmlvDccTkXEFqqhJ9tiQPmq1Tyet3mZSmbXTusxUP\nPIg7UxcKEMdsMxh7QYXabKJRgv7MPtaQShJdmsmMlw9CQE3tFEgtHKduC1KnmMxP\n09zxUSq9Z2ReVPUGnb/6lk6op3P0wipNTnoQxRquS3ZJmYa74hwfNik7XdNiPQ5i\ni2uWFiUB3hkyMvD70/zoxVRPmH0Acm5sAdsQWC9t3j9rkQ4TxkzIEtH/7qGXPSGX\nEGvYpTHQQlRzOMv+uKsnSl5nMTDpzMAWXf4HkcNAdWg+JV//8yB+KVUnvoAte98z\nfvKIWTZgimpaOdLciE/Tw+ebbmxTDqPI7TT2tDS9mJV3\n-----END CERTIFICATE-----\n",
+            "defaultMode": "Secure",
+            "domain": "localdomain",
+            "host-subject": "CN=*.localdomain",
+            "server-cert": "-----BEGIN CERTIFICATE-----\nMIIC3DCCAcQCAgKmMA0GCSqGSIb3DQEBCwUAME0xCzAJBgNVBAYTAkNBMRIwEAYD\nVQQHDAlCYXJjZWxvbmExFDASBgNVBAoMC2xvY2FsZG9tYWluMRQwEgYDVQQDDAts\nb2NhbGRvbWFpbjAgFw0yNjEyMjcxNDEzMTFaGA8yMDU0MDUxMzE0MTMxMVowGDEW\nMBQGA1UEAwwNKi5sb2NhbGRvbWFpbjCCASIwDQYJKoZIhvcNAQEBBQADggEPADCC\nAQoCggEBAPJxXMT0wJ1/LSwQ6UX0w310Bb/Kv8feZMSu6t87re+852Kg6OUqBH3h\n9+0nifafGYSosBPTnrQznOVwX7qoR1mQOabrKxsQMlQ73rnqNHDWB1hjs8U8U3rD\nU1a6H+r/3CVxWYC3yVZz+HKgLdW9DqkeUxQ041+T0Dj52D2X5idm/958FhdfwXR9\n4YswxJKUJ+sxYk1wnunGSp6VKct8A6tAthip+/65EBgayfXh+wAXwCw6++XOIecX\n5il+EV+SBBiZWcQlLPyl96ZkxjAcMGpdKiQqHhQry8yMJTd7loQlcfeRIr5OpJ0y\nSHZ8Xp97fJlaOf5qUzfCsOsyf0QF7Q0CAwEAATANBgkqhkiG9w0BAQsFAAOCAQEA\nMZwRFdDinBjRPLJOJMjKQrKHe6hbGue2NYnMtz13ANOwOAG8O+rAmLYhXJEUdbSM\nMRrInr1y8MBQYiGVt6iaFA02cOPe7iMoJZCcYRcTepkCsPGscnmKVxnzOIL5P8n0\nmKRdivN7OoIr6yv3fZZihfkPE0BhduIRvKM5JgNAQzGJtOJQw7XbC6/WAV2r2Nch\nAhGMXVlxgSp8424ZEamyJHWJ1r0ocKR7FGzZ/oAe6vkb0oPyDHyk1pwADmJgq4DU\nYV9UgpqlniUDHPm0zK3qKqbHIQ5drD2hipUP56RoCkGFuV8SymK57rpSJbR+tg8z\nueAVUWzKkis9uEYN00oy5g==\n-----END CERTIFICATE-----\n"
+          }
+        }
+      }
+    }
+  ],
+  "start_response": {
+    "status": 200,
+    "body": "{\"id\": \"9ac1cc44-0ce1-4832-872a-eab96a79afa9\"}"
+  },
+  "start_timeline": [
+    {
+      "t": 0,
+      "state": "Starting",
+      "detail": "\"Ready to Start\""
+    },
+    {
+      "t": 1,
+      "state": "Started",
+      "detail": "\"Event received: Booted\""
+    }
+  ],
+  "viewers": {
+    "browser-vnc": {
+      "status": 200,
+      "body": "{\"kind\": \"browser\", \"protocol\": \"vnc\", \"viewer\": \"https://100.75.203.102/viewer/noVNC?cookie=eyJ3ZWJfdmlld2VyIjogeyJ2bU5hbWUiOiAiYWNjZXB0YW5jZS1kZW1vIiwgInZtSG9zdCI6ICJpc2FyZC1oeXBlcnZpc29yIiwgInZtUG9ydCI6ICI1OTAyIiwgImhvc3QiOiAiMTAwLjc1LjIwMy4xMDIiLCAicG9ydCI6ICIxOTQ0NCIsICJ0b2tlbiI6ICJ3Z2FORGpEWWJQRFNqbEtUcXNYTFpoRHdQOENTbGR5TyIsICJleHAiOiAxNzk4Mzk2OTk0LjUwNTg4Nn19\", \"urlp\": \"https://100.75.203.102/viewer/noVNC/?vmName=acceptance-demo&vmHost=isard-hypervisor&host=100.75.203.102&port=19444&vmPort=5902&passwd=wgaNDjDYbPDSjlKTqsXLZhDwP8CSldyO\", \"cookie\": \"eyJ3ZWJfdmlld2VyIjogeyJ2bU5hbWUiOiAiYWNjZXB0YW5jZS1kZW1vIiwgInZtSG9zdCI6ICJpc2FyZC1oeXBlcnZpc29yIiwgInZtUG9ydCI6ICI1OTAyIiwgImhvc3QiOiAiMTAwLjc1LjIwMy4xMDIiLCAicG9ydCI6ICIxOTQ0NCIsICJ0b2tlbiI6ICJ3Z2FORGpEWWJQRFNqbEtUcXNYTFpoRHdQOENTbGR5TyIsICJleHAiOiAxNzk4Mzk2OTk0LjUwNTg4Nn19\", \"values\": {\"vmName\": \"acceptance-demo\", \"vmHost\": \"isard-hypervisor\", \"vmPort\": \"5902\", \"host\": \"100.75.203.102\", \"port\": \"19444\", \"token\": \"wgaNDjDYbPDSjlKTqsXLZhDwP8CSldyO\", \"exp\": 1798396994.505886}}"
+    },
+    "browser-spice": {
+      "status": 200,
+      "body": "{\"kind\": \"browser\", \"protocol\": \"spice\", \"viewer\": \"https://100.75.203.102/viewer/spice-web-client/\", \"urlp\": \"https://100.75.203.102/viewer/spice-web-client/?vmName=acceptance-demo&vmHost=isard-hypervisor&host=100.75.203.102&vmPort=19444&passwd=wgaNDjDYbPDSjlKTqsXLZhDwP8CSldyO\", \"cookie\": \"eyJ3ZWJfdmlld2VyIjogeyJ2bU5hbWUiOiAiYWNjZXB0YW5jZS1kZW1vIiwgInZtSG9zdCI6ICJpc2FyZC1oeXBlcnZpc29yIiwgInZtUG9ydCI6ICI1OTAwIiwgImhvc3QiOiAiMTAwLjc1LjIwMy4xMDIiLCAicG9ydCI6ICIxOTQ0NCIsICJ0b2tlbiI6ICJ3Z2FORGpEWWJQRFNqbEtUcXNYTFpoRHdQOENTbGR5TyJ9fQ==\", \"values\": {\"vmName\": \"acceptance-demo\", \"vmHost\": \"isard-hypervisor\", \"vmPort\": \"5900\", \"host\": \"100.75.203.102\", \"port\": \"19444\", \"token\": \"wgaNDjDYbPDSjlKTqsXLZhDwP8CSldyO\"}}"
+    },
+    "file-spice": {
+      "status": 200,
+      "body": "{\"kind\": \"file\", \"protocol\": \"spice\", \"name\": \"isard-spice\", \"ext\": \"vv\", \"mime\": \"application/x-virt-viewer\", \"content\": \"[virt-viewer]\\n        type=spice\\n        proxy=http://100.75.203.102:19081\\n        host=isard-hypervisor\\n        password=wgaNDjDYbPDSjlKTqsXLZhDwP8CSldyO\\n        tls-port=5901\\n        fullscreen=0\\n        title=acceptance-demo (TLS):%d - Prem SHIFT+F12 per sortir\\n        enable-smartcard=0\\n        enable-usb-autoshare=1\\n        delete-this-file=1\\n        usb-filter=-1,-1,-1,-1,0\\n        tls-ciphers=DEFAULT\\n        host-subject=CN=*.localdomain\\n        ca=-----BEGIN CERTIFICATE-----\\\\nMIIDfTCCAmWgAwIBAgIURs1+Vk8+MRxq2kYoNKF03j5VHb4wDQYJKoZIhvcNAQEL\\\\nBQAwTTELMAkGA1UEBhMCQ0ExEjAQBgNVBAcMCUJhcmNlbG9uYTEUMBIGA1UECgwL\\\\nbG9jYWxkb21haW4xFDASBgNVBAMMC2xvY2FsZG9tYWluMCAXDTI2MTIyNzE0MTMx\\\\nMVoYDzIwNTQwNTEzMTQxMzExWjBNMQswCQYDVQQGEwJDQTESMBAGA1UEBwwJQmFy\\\\nY2Vsb25hMRQwEgYDVQQKDAtsb2NhbGRvbWFpbjEUMBIGA1UEAwwLbG9jYWxkb21h\\\\naW4wggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQC8LSvp8FvXUDmV8eTf\\\\nN1F+88YJFlsDexkpiFJ2FWq2rmXWS99PdyjdpeUt4qwiCLiV5hNwkDFOS/Btsyn6\\\\nDEYgqrwIX3iedGhMmf55iLXe9mHkF+IQcDBx6Xb4ZjARpoM1pyOnp2xiU1AhoFg0\\\\neMkKtdkV73WPvPYfePI/cI9R65QmVxWCLnqRHK5fIcndieEoDJPGrUvTIuCiVgTc\\\\nSb2Q2hqfYsy791S/RBiPhFAiXURcACsEqpuXFBofjn4Muu2WYsvkeOiJBtKz1ApJ\\\\nFT9nynD2gdtHVVrhhujnd/gIs+0Ydz/JZSCmKTqbRD7+SaZ/rcc/d8Ae1yD7K9HR\\\\nfmUbAgMBAAGjUzBRMB0GA1UdDgQWBBRt57uLzutiQ35fg2vOjYRO3Lk+NDAfBgNV\\\\nHSMEGDAWgBRt57uLzutiQ35fg2vOjYRO3Lk+NDAPBgNVHRMBAf8EBTADAQH/MA0G\\\\nCSqGSIb3DQEBCwUAA4IBAQATmlvDccTkXEFqqhJ9tiQPmq1Tyet3mZSmbXTusxUP\\\\nPIg7UxcKEMdsMxh7QYXabKJRgv7MPtaQShJdmsmMlw9CQE3tFEgtHKduC1KnmMxP\\\\n09zxUSq9Z2ReVPUGnb/6lk6op3P0wipNTnoQxRquS3ZJmYa74hwfNik7XdNiPQ5i\\\\ni2uWFiUB3hkyMvD70/zoxVRPmH0Acm5sAdsQWC9t3j9rkQ4TxkzIEtH/7qGXPSGX\\\\nEGvYpTHQQlRzOMv+uKsnSl5nMTDpzMAWXf4HkcNAdWg+JV//8yB+KVUnvoAte98z\\\\nfvKIWTZgimpaOdLciE/Tw+ebbmxTDqPI7TT2tDS9mJV3\\\\n-----END CERTIFICATE-----\\\\n\\n        toggle-fullscreen=shift+f11\\n        release-cursor=shift+f12\\n        secure-attention=ctrl+alt+end\\n        secure-channels=main;inputs;cursor;playback;record;display;usbredir;smartcard\"}"
+    }
+  }
+}

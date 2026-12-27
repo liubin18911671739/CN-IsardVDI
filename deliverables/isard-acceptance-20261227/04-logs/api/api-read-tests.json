@@ -1,0 +1,198 @@
+{
+  "base": "https://server-thinkstation-p360-tower.tailf55364.ts.net:19443",
+  "timestamp": "2026-12-27 22:35:35",
+  "tests": [
+    {
+      "method": "GET",
+      "path": "/api/v3/user",
+      "status": 200,
+      "elapsed": 0.097,
+      "content_type": "application/json",
+      "body": "{\"accessed\": 1798382133, \"active\": true, \"category\": \"default\", \"category_name\": \"Default\", \"email\": \"admin@isard.io\", \"group\": \"default-default\", \"group_name\": \"Default\", \"id\": \"local-default-admin-admin\", \"name\": \"Administrator\", \"photo\": \"\", \"provider\": \"local\", \"quota\": false, \"role\": \"admin\", \"role_name\": \"Administrator\", \"secondary_groups\": [], \"uid\": \"admin\", \"username\": \"admin\", \"vpn\": {\"iptables\": [], \"wireguard\": {\"Address\": \"10.0.0.2\", \"AllowedIPs\": \"10.2.0.0/16\", \"connected\": false, \"extra_client_nets\": null, \"keys\": {\"private\": \"oFHBvGdqnt+HBmhB0iV80JMW4RMCgthwcp62BaUYRXg=\", \"public\": \"DfDUQjcLIt+RdhmB4z1IENDVpCeBhz36AtuWRiTvxXE=\"}, \"remote_ip\": null, \"remote_port\": null}}, \"used\": {\"desktops\": 0, \"templates\": 0, \"isos\": 0, \"total_size\": 0.0, \"media_size\": 0.0, \"storage_size\": 0.0, \"running\": 0, \"memory\": 0.0, \"vcpus\": 0}, \"restriction_applied\": \"user_quota\"}"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v3/user/config",
+      "status": 200,
+      "elapsed": 0.08,
+      "content_type": "application/json",
+      "body": "{\"show_bookings_button\": true, \"documentation_url\": \"http://www.cecdcloud.cn/\", \"show_temporal_tab\": false}"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v3/user/desktops",
+      "status": 200,
+      "elapsed": 0.062,
+      "content_type": "application/json",
+      "body": "[]"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v3/user/templates",
+      "status": 200,
+      "elapsed": 0.108,
+      "content_type": "application/json",
+      "body": "[]"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v3/user/webapp_desktops",
+      "status": 200,
+      "elapsed": 0.067,
+      "content_type": "application/json",
+      "body": "[]"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v3/user/webapp_templates",
+      "status": 200,
+      "elapsed": 0.079,
+      "content_type": "application/json",
+      "body": "[]"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v3/hypervisors",
+      "status": 200,
+      "elapsed": 0.056,
+      "content_type": "application/json",
+      "body": "[{\"buffering_hyper\": false, \"capabilities\": {\"disk_operations\": true, \"hypervisor\": true}, \"description\": \"Added through api\", \"detail\": \"\", \"enabled\": true, \"force_get_hyp_info\": false, \"gpu_only\": false, \"hostname\": \"isard-hypervisor\", \"hypervisors_pools\": [\"default\"], \"id\": \"isard-hypervisor-102\", \"info\": {\"arch\": \"x86_64\", \"cpu_cores\": 24, \"cpu_mhz\": 799, \"cpu_model\": \"U3E1\", \"cpu_model_type\": \"Broadwell-noTSX-IBRS\", \"cpu_threads\": 24, \"kvm_module\": \"intel\", \"libvirt_version\": \"7.9.0\", \"memory_banks\": 4, \"memory_in_MB\": 128485, \"memory_speed\": \"4800 MT/s\", \"memory_type\": \"<OUT OF SPEC>\", \"motherboard_manufacturer\": \"LENOVO\", \"motherboard_model\": \"30FNA0FUCW\", \"nested\": true, \"numa_nodes\": 1, \"qemu_version\": \"6.1.1\", \"threads_x_core\": 1, \"virtualization_capabilities\": \"vmx\"}, \"isard_hyper_vpn_host\": \"isard-vpn\", \"min_free_mem_gb\": 0, \"mountpoints\": [{\"mount\": \"/\", \"usage\": 95}, {\"mount\": \"/isard\", \"usage\": 85}], \"nvidia_enabled\": false, \"only_forced\": false, \"port\": \"2022\", \"prev_status\": [{\"detail\": \"\", \"status\": \"Offline\", \"status_time\": false}, {\"detail\": \"\", \"status\": \"Offline\", \"status_time\": false}], \"stats\": {\"cpu_5min\": {\"idle\": 80.975, \"iowait\": 11.553, \"kernel\": 3.202, \"used\": 19.025, \"user\": 4.27}, \"cpu_current\": {\"idle\": 80.975, \"iowait\": 11.553, \"kernel\": 3.202, \"used\": 19.025, \"user\": 4.27}, \"mem_stats\": {\"available\": 94636932, \"buffers\": 3230952, \"cached\": 82987616, \"free\": 11649316, \"total\": 131569464}, \"time\": 2.006}, \"status\": \"Online\", \"status_time\": 179"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v3/hypervisors/status",
+      "status": 400,
+      "elapsed": 0.064,
+      "content_type": "{'Content-Type': 'application/json'}",
+      "body": "{\"data\":\"\",\"debug\":\"----------- DEBUG START -------------\\n\\rNoneType: None\\n----------- DEBUG STOP  -------------\",\"description\":\"Hypervisor status incorrect\",\"description_code\":\"bad_request\",\"error\":\"bad_request\",\"function\":\"HypervisorsView.py:33:api_v3_hypervisors\",\"function_call\":\"decorators.py:89:decorated\",\"msg\":\"Bad request\",\"params\":null,\"request\":\"----------- REQUEST START -----------\\nGET http://server-thinkstation-p360-tower.tailf55364.ts.net:19443/api/v3/hypervisors/status\\r\\nHost: server-thinkstation-p360-tower.tailf55364.ts.net:19443\\r\\nUser-Agent: python-requests/2.32.5\\r\\nAccept-Encoding: gzip, deflate\\r\\nAccept: */*\\r\\nAuthorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTgzOTY1MzMsImlzcyI6ImlzYXJkLWF1dGhlbnRpY2F0aW9uIiwia2lkIjoiaXNhcmR2ZGkiLCJkYXRhIjp7InByb3ZpZGVyIjoibG9jYWwiLCJ1c2VyX2lkIjoibG9jYWwtZGVmYXVsdC1hZG1pbi1hZG1pbiIsInJvbGVfaWQiOiJhZG1pbiIsImNhdGVnb3J5X2lkIjoiZGVmYXVsdCIsImdyb3VwX2lkIjoiZGVmYXVsdC1kZWZhdWx0IiwibmFtZSI6IkFkbWluaXN0cmF0b3IifX0.4na43y6O-ivp1cD7eG6Oc_ZJgeoK2pKbPOhKb0Qog3c\\r\\nCookie: authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTgzOTY1MzMsImlzcyI6ImlzYXJkLWF1dGhlbnRpY2F0aW9uIiwia2lkIjoiaXNhcmR2ZGkiLCJkYXRhIjp7InByb3ZpZGVyIjoibG9jYWwiLCJ1c2VyX2lkIjoibG9jYWwtZGVmYXVsdC1hZG1pbi1hZG1pbiIsInJvbGVfaWQiOiJhZG1pbiIsImNhdGVnb3J5X2lkIjoiZGVmYXVsdCIsImdyb3VwX2lkIjoiZGVmYXVsdC1kZWZhdWx0IiwibmFtZSI6IkFkbWluaXN0cmF0b3IifX0.4na43y6O-ivp1cD7eG6Oc_ZJgeoK2pKbPOhKb0Qog3c\\r\\nX-Forwarded-For: 10.200.250.1\\r\\nConnection:"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v3/hypervisors/gpus",
+      "status": 400,
+      "elapsed": 0.067,
+      "content_type": "{'Content-Type': 'application/json'}",
+      "body": "{\"data\":\"\",\"debug\":\"----------- DEBUG START -------------\\n\\rNoneType: None\\n----------- DEBUG STOP  -------------\",\"description\":\"Hypervisor status incorrect\",\"description_code\":\"bad_request\",\"error\":\"bad_request\",\"function\":\"HypervisorsView.py:33:api_v3_hypervisors\",\"function_call\":\"decorators.py:89:decorated\",\"msg\":\"Bad request\",\"params\":null,\"request\":\"----------- REQUEST START -----------\\nGET http://server-thinkstation-p360-tower.tailf55364.ts.net:19443/api/v3/hypervisors/gpus\\r\\nHost: server-thinkstation-p360-tower.tailf55364.ts.net:19443\\r\\nUser-Agent: python-requests/2.32.5\\r\\nAccept-Encoding: gzip, deflate\\r\\nAccept: */*\\r\\nAuthorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTgzOTY1MzMsImlzcyI6ImlzYXJkLWF1dGhlbnRpY2F0aW9uIiwia2lkIjoiaXNhcmR2ZGkiLCJkYXRhIjp7InByb3ZpZGVyIjoibG9jYWwiLCJ1c2VyX2lkIjoibG9jYWwtZGVmYXVsdC1hZG1pbi1hZG1pbiIsInJvbGVfaWQiOiJhZG1pbiIsImNhdGVnb3J5X2lkIjoiZGVmYXVsdCIsImdyb3VwX2lkIjoiZGVmYXVsdC1kZWZhdWx0IiwibmFtZSI6IkFkbWluaXN0cmF0b3IifX0.4na43y6O-ivp1cD7eG6Oc_ZJgeoK2pKbPOhKb0Qog3c\\r\\nCookie: authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTgzOTY1MzMsImlzcyI6ImlzYXJkLWF1dGhlbnRpY2F0aW9uIiwia2lkIjoiaXNhcmR2ZGkiLCJkYXRhIjp7InByb3ZpZGVyIjoibG9jYWwiLCJ1c2VyX2lkIjoibG9jYWwtZGVmYXVsdC1hZG1pbi1hZG1pbiIsInJvbGVfaWQiOiJhZG1pbiIsImNhdGVnb3J5X2lkIjoiZGVmYXVsdCIsImdyb3VwX2lkIjoiZGVmYXVsdC1kZWZhdWx0IiwibmFtZSI6IkFkbWluaXN0cmF0b3IifX0.4na43y6O-ivp1cD7eG6Oc_ZJgeoK2pKbPOhKb0Qog3c\\r\\nX-Forwarded-For: 10.200.250.1\\r\\nConnection: c"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v3/admin/users",
+      "status": 200,
+      "elapsed": 0.068,
+      "content_type": "application/json",
+      "body": "[{\"accessed\": 1798382133, \"active\": true, \"category\": \"default\", \"email\": \"admin@isard.io\", \"group\": \"default-default\", \"id\": \"local-default-admin-admin\", \"name\": \"Administrator\", \"password\": \"$2b$12$2MPp2B9.VM8b1EBL3bC/0e8ZsRkRNA2U5IyehG93yumBBRJFTFNqu\", \"photo\": \"\", \"provider\": \"local\", \"quota\": false, \"role\": \"admin\", \"secondary_groups\": [], \"uid\": \"admin\", \"username\": \"admin\", \"vpn\": {\"iptables\": [], \"wireguard\": {\"Address\": \"10.0.0.2\", \"AllowedIPs\": \"10.2.0.0/16\", \"connected\": false, \"extra_client_nets\": null, \"keys\": {\"private\": \"oFHBvGdqnt+HBmhB0iV80JMW4RMCgthwcp62BaUYRXg=\", \"public\": \"DfDUQjcLIt+RdhmB4z1IENDVpCeBhz36AtuWRiTvxXE=\"}, \"remote_ip\": null, \"remote_port\": null}}}]"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v3/admin/categories",
+      "status": 200,
+      "elapsed": 0.071,
+      "content_type": "application/json",
+      "body": "[{\"frontend\": true, \"id\": \"default\", \"name\": \"Default\"}]"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v3/admin/groups",
+      "status": 200,
+      "elapsed": 0.07,
+      "content_type": "application/json",
+      "body": "[{\"description\": \"[Default] Default group\", \"enrollment\": {\"advanced\": false, \"manager\": false, \"user\": false}, \"external_app_id\": null, \"external_gid\": null, \"id\": \"default-default\", \"limits\": false, \"linked_groups\": [], \"linked_groups_data\": [], \"name\": \"Default\", \"parent_category\": \"default\", \"quota\": false, \"uid\": \"default\"}]"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v3/admin/templates",
+      "status": 500,
+      "elapsed": 0.059,
+      "content_type": "text/html; charset=utf-8",
+      "body": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 3.2 Final//EN\">\n<title>500 Internal Server Error</title>\n<h1>Internal Server Error</h1>\n<p>The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.</p>\n"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v3/admin/storage",
+      "status": 200,
+      "elapsed": 0.065,
+      "content_type": "application/json",
+      "body": "[]"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v3/admin/storage/physical/hypervisors",
+      "status": 400,
+      "elapsed": 0.066,
+      "content_type": "{'Content-Type': 'application/json'}",
+      "body": "{\"data\":\"\",\"debug\":\"\",\"description\":\"Table should be domains or media\",\"description_code\":\"bad_request\",\"error\":\"bad_request\",\"function\":\"AdminStoragePhysicalView.py:29:api_v3_admin_get_storage_physical\",\"function_call\":\"decorators.py:89:decorated\",\"msg\":\"Bad request\",\"params\":null,\"request\":\"----------- REQUEST START -----------\\nGET http://server-thinkstation-p360-tower.tailf55364.ts.net:19443/api/v3/admin/storage/physical/hypervisors\\r\\nHost: server-thinkstation-p360-tower.tailf55364.ts.net:19443\\r\\nUser-Agent: python-requests/2.32.5\\r\\nAccept-Encoding: gzip, deflate\\r\\nAccept: */*\\r\\nAuthorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTgzOTY1MzMsImlzcyI6ImlzYXJkLWF1dGhlbnRpY2F0aW9uIiwia2lkIjoiaXNhcmR2ZGkiLCJkYXRhIjp7InByb3ZpZGVyIjoibG9jYWwiLCJ1c2VyX2lkIjoibG9jYWwtZGVmYXVsdC1hZG1pbi1hZG1pbiIsInJvbGVfaWQiOiJhZG1pbiIsImNhdGVnb3J5X2lkIjoiZGVmYXVsdCIsImdyb3VwX2lkIjoiZGVmYXVsdC1kZWZhdWx0IiwibmFtZSI6IkFkbWluaXN0cmF0b3IifX0.4na43y6O-ivp1cD7eG6Oc_ZJgeoK2pKbPOhKb0Qog3c\\r\\nCookie: authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTgzOTY1MzMsImlzcyI6ImlzYXJkLWF1dGhlbnRpY2F0aW9uIiwia2lkIjoiaXNhcmR2ZGkiLCJkYXRhIjp7InByb3ZpZGVyIjoibG9jYWwiLCJ1c2VyX2lkIjoibG9jYWwtZGVmYXVsdC1hZG1pbi1hZG1pbiIsInJvbGVfaWQiOiJhZG1pbiIsImNhdGVnb3J5X2lkIjoiZGVmYXVsdCIsImdyb3VwX2lkIjoiZGVmYXVsdC1kZWZhdWx0IiwibmFtZSI6IkFkbWluaXN0cmF0b3IifX0.4na43y6O-ivp1cD7eG6Oc_ZJgeoK2pKbPOhKb0Qog3c\\r\\nX-Forwarded-For: 10.200.250.1\\r\\nConnection: close\\r\\n\\r\\n----------- REQUEST STOP  ---------"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v3/media",
+      "status": 200,
+      "elapsed": 0.072,
+      "content_type": "application/json",
+      "body": "[]"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v3/media_allowed",
+      "status": 200,
+      "elapsed": 0.066,
+      "content_type": "application/json",
+      "body": "[]"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v3/media/installs",
+      "status": 200,
+      "elapsed": 0.064,
+      "content_type": "application/json",
+      "body": "[{\"id\": \"win10Virtio\", \"name\": \"Microsoft windows 10 with Virtio devices\", \"vers\": \"10.0\"}, {\"id\": \"win7Virtio\", \"name\": \"Microsoft windows 7 with Virtio devices\", \"vers\": \"6.1\"}]"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v3/stats",
+      "status": 200,
+      "elapsed": 0.091,
+      "content_type": "application/json",
+      "body": "{\"users\": {\"total\": 1, \"status\": {\"enabled\": 1, \"disabled\": 0}, \"roles\": {\"admin\": 1}}, \"desktops\": {\"total\": 0, \"status\": {\"Started\": 0, \"Stopped\": 0, \"Failed\": 0, \"Unknown\": 0, \"Other\": 0}}, \"templates\": {\"total\": 0, \"status\": {\"enabled\": 0, \"disabled\": 0}}}"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v3/stats/categories",
+      "status": 200,
+      "elapsed": 0.075,
+      "content_type": "application/json",
+      "body": "{\"category\": {\"default\": {\"users\": {\"total\": 1, \"status\": {\"enabled\": 1, \"disabled\": 0}, \"roles\": {\"admin\": 1, \"manager\": 0, \"advanced\": 0, \"user\": 0}}, \"desktops\": {\"total\": 0, \"status\": {\"Started\": 0, \"Stopped\": 0, \"Failed\": 0, \"Unknown\": 0, \"Other\": 0}}, \"templates\": {\"total\": 0, \"status\": {\"enabled\": 0, \"disabled\": 0}}}}}"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v3/stats/categories/limits",
+      "status": 200,
+      "elapsed": 0.067,
+      "content_type": "application/json",
+      "body": "{\"category\": {\"default\": {\"Started desktops\": 0, \"vCPUs\": {\"Limit\": 0, \"Running\": 0}, \"Memory\": {\"Limit\": 0, \"Running\": 0}}}}"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v3/stats/categories/deployments",
+      "status": 200,
+      "elapsed": 0.053,
+      "content_type": "application/json",
+      "body": "{\"categories\": {}}"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v3/storage/ready",
+      "status": 200,
+      "elapsed": 0.053,
+      "content_type": "application/json",
+      "body": "[]"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v3/hypervisor",
+      "status": 404,
+      "elapsed": 0.045,
+      "content_type": "text/html; charset=utf-8",
+      "body": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 3.2 Final//EN\">\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n"
+    }
+  ]
+}

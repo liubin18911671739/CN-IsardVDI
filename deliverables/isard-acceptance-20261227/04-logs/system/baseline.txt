@@ -1,0 +1,65 @@
+=== DATE ===
+2026年 12月 27日 星期日 22:32:35 CST
+=== UNAME ===
+Linux server-ThinkStation-P360-Tower 6.8.0-101-generic #101~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Feb 11 13:19:54 UTC  x86_64 x86_64 x86_64 GNU/Linux
+=== DOCKER ===
+Client 28.1.1 Server 28.1.1
+Docker Compose version v2.35.1
+=== RESOURCES ===
+               total        used        free      shared  buff/cache   available
+内存：      125Gi        19Gi        12Gi       490Mi        93Gi       104Gi
+交换：      8.0Gi       8.0Gi        21Mi
+24
+=== DISK ===
+文件系统        大小  已用  可用 已用% 挂载点
+/dev/nvme0n1p2  938G  754G  137G   85% /
+/dev/sda1       3.6T  3.3T  188G   95% /data
+/dev/nvme0n1p2  938G  754G  137G   85% /
+=== KVM ===
+crw-rw----+ 1 root kvm 10, 232 12月 27 22:20 /dev/kvm
+=== PORTS ===
+udp   UNCONN 0      0                                     0.0.0.0:443        0.0.0.0:*                                                                  
+udp   UNCONN 0      0                                     0.0.0.0:4443       0.0.0.0:*                                                                  
+udp   UNCONN 0      0                                        [::]:443           [::]:*                                                                  
+udp   UNCONN 0      0                                        [::]:4443          [::]:*                                                                  
+tcp   LISTEN 0      4096                                  0.0.0.0:19999      0.0.0.0:*                                                                  
+tcp   LISTEN 0      4096                                  0.0.0.0:19080      0.0.0.0:*                                                                  
+tcp   LISTEN 0      4096                                  0.0.0.0:19443      0.0.0.0:*                                                                  
+tcp   LISTEN 0      4096                100.75.203.102%tailscale0:443        0.0.0.0:*                                                                  
+tcp   LISTEN 0      4096   [fd7a:115c:a1e0::283b:cb66]%tailscale0:443           [::]:*                                                                  
+tcp   LISTEN 0      4096                                     [::]:19999         [::]:*                                                                  
+tcp   LISTEN 0      4096                                     [::]:19080         [::]:*                                                                  
+tcp   LISTEN 0      4096                                     [::]:19443         [::]:*                                                                  
+=== SYSCTL ===
+fs.inotify.max_user_instances = 1024
+fs.inotify.max_user_watches = 524288
+=== CERT ===
+subject=CN = server-thinkstation-p360-tower.tailf55364.ts.net
+issuer=C = US, O = Let's Encrypt, CN = YE1
+notBefore=Dec 14 10:19:46 2026 GMT
+notAfter=Mar 14 10:19:45 2027 GMT
+=== CRON ===
+0 4 1 * * root /usr/local/sbin/renew-isard-cert.sh >> /var/log/isard-cert-renew.log 2>&1
+=== COMPOSE PS ===
+NAME                        STATUS                    PORTS
+isard-api                   Up 18 minutes (healthy)   
+isard-authentication        Up 13 minutes             
+isard-db                    Up 19 minutes (healthy)   8080/tcp, 28015/tcp, 29015/tcp
+isard-engine                Up 14 minutes (healthy)   
+isard-grafana               Up 14 minutes             3000/tcp
+isard-grafana-agent         Up 10 minutes             
+isard-guac                  Up 19 minutes             4567/tcp
+isard-hypervisor            Up 14 minutes             
+isard-loki                  Up 14 minutes             3100/tcp
+isard-portal                Up 3 minutes              0.0.0.0:19080->80/tcp, [::]:19080->80/tcp, 0.0.0.0:19443->443/tcp, [::]:19443->443/tcp, 0.0.0.0:19999->9999/tcp, [::]:19999->9999/tcp
+isard-prometheus            Up 19 minutes             9090/tcp
+isard-scheduler             Up 18 minutes (healthy)   
+isard-squid                 Up 14 minutes             
+isard-static                Up 19 minutes             80/tcp
+isard-stats-cadvisor        Up 14 minutes (healthy)   8080/tcp
+isard-stats-go              Up 13 minutes             
+isard-stats-node-exporter   Up 19 minutes             
+isard-stats-rethinkdb       Up 14 minutes             
+isard-vpn                   Up 13 minutes             0.0.0.0:443->443/udp, [::]:443->443/udp, 0.0.0.0:4443->4443/udp, [::]:4443->4443/udp
+isard-webapp                Up 7 minutes (healthy)    5000/tcp
+isard-websockify            Up 14 minutes             

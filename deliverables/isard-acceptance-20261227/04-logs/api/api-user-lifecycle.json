@@ -1,0 +1,96 @@
+{
+  "tests": [
+    {
+      "test": "admin_login",
+      "method": "POST",
+      "path": "/authentication/login",
+      "status": 200,
+      "body": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTgzOTY1ODIsImlzcyI6ImlzYXJkLWF1dGhlbnRpY2F0aW9uIiwia2lkIjoiaXNhcmR2ZGkiLCJkYXRhIjp7InByb3ZpZGVyIjoibG9jYWwiLCJ1c2VyX2lkIjoibG9jYWwtZGVmYXVsdC1hZG1pbi1hZG1pbiIsInJvbGVfaWQiOiJhZG1pbiIsImNhdGVnb3J5X2lkIjoiZGVmYXVsdCIsImdyb3VwX2lkIjoiZGVmYXVsdC1kZWZhdWx0IiwibmFtZSI6IkFkbWluaXN0cmF0b3IifX0.aeNpAJCDp_9F2QuzDqe40seQ7MUK5H7xwK8DME7-He4"
+    },
+    {
+      "test": "list_groups",
+      "method": "GET",
+      "path": "/api/v3/admin/groups",
+      "status": 200,
+      "body": "[{\"description\": \"[Default] Default group\", \"enrollment\": {\"advanced\": false, \"manager\": false, \"user\": false}, \"external_app_id\": null, \"external_gid\": null, \"id\": \"default-default\", \"limits\": false, \"linked_groups\": [], \"linked_groups_data\": [], \"name\": \"Default\", \"parent_category\": \"default\", \"quota\": false, \"uid\": \"default\"}]"
+    },
+    {
+      "test": "list_categories",
+      "method": "GET",
+      "path": "/api/v3/admin/categories",
+      "status": 200,
+      "body": "[{\"frontend\": true, \"id\": \"default\", \"name\": \"Default\"}]"
+    },
+    {
+      "test": "create_user",
+      "method": "POST",
+      "path": "/api/v3/admin/user",
+      "status": 200,
+      "body": "{\"name\": \"\\u8def\\u6f14\\u6d4b\\u8bd5\\u7528\\u6237\", \"email\": \"acceptance@example.com\", \"role\": \"user\", \"category\": \"default\", \"group\": \"default-default\", \"provider\": \"local\", \"username\": \"acceptance\", \"password\": \"$2b$12$bRfX9j3sDi2SEhN4SYGWSefC6m5wyMmbkwKz0GyiuBJwxqfEgMSS6\", \"active\": true, \"description\": \"acceptance test user\", \"id\": \"7209320e-8ecb-42fd-87aa-b782af6042b8\", \"accessed\": 1798382183, \"quota\": false, \"uid\": \"acceptance\", \"secondary_groups\": []}"
+    },
+    {
+      "test": "list_users_after_create",
+      "method": "GET",
+      "path": "/api/v3/admin/users",
+      "status": 200,
+      "body": "[{\"accessed\": 1798382182, \"active\": true, \"category\": \"default\", \"email\": \"admin@isard.io\", \"group\": \"default-default\", \"id\": \"local-default-admin-admin\", \"name\": \"Administrator\", \"password\": \"$2b$12$2MPp2B9.VM8b1EBL3bC/0e8ZsRkRNA2U5IyehG93yumBBRJFTFNqu\", \"photo\": \"\", \"provider\": \"local\", \"quota\": false, \"role\": \"admin\", \"secondary_groups\": [], \"uid\": \"admin\", \"username\": \"admin\", \"vpn\": {\"iptables\": [], \"wireguard\": {\"Address\": \"10.0.0.2\", \"AllowedIPs\": \"10.2.0.0/16\", \"connected\": false, \"extra_client_nets\": null, \"keys\": {\"private\": \"oFHBvGdqnt+HBmhB0iV80JMW4RMCgthwcp62BaUYRXg=\", \"public\": \"DfDUQjcLIt+RdhmB4z1IENDVpCeBhz36AtuWRiTvxXE=\"}, \"remote_ip\": null, \"remote_port\": null}}}, {\"accessed\": 1798382183, \"active\": true, \"category\": \"default\", \"description\": \"acceptance test user\", \"email"
+    },
+    {
+      "test": "test_user_login",
+      "method": "POST",
+      "path": "/authentication/login",
+      "status": 200,
+      "body": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTgzOTY1ODMsImlzcyI6ImlzYXJkLWF1dGhlbnRpY2F0aW9uIiwia2lkIjoiaXNhcmR2ZGkiLCJkYXRhIjp7InByb3ZpZGVyIjoibG9jYWwiLCJ1c2VyX2lkIjoiNzIwOTMyMGUtOGVjYi00MmZkLTg3YWEtYjc4MmFmNjA0MmI4Iiwicm9sZV9pZCI6InVzZXIiLCJjYXRlZ29yeV9pZCI6ImRlZmF1bHQiLCJncm91cF9pZCI6ImRlZmF1bHQtZGVmYXVsdCIsIm5hbWUiOiLot6_mvJTmtYvor5XnlKjmiLcifX0.5TO3d_L5vsF48umjbdBrZlHuA7bG_FiSuuAfiPPIMJw"
+    },
+    {
+      "test": "test_user_me",
+      "method": "GET",
+      "path": "/api/v3/user",
+      "status": 200,
+      "body": "{\"accessed\": 1798382183, \"active\": true, \"category\": \"default\", \"category_name\": \"Default\", \"description\": \"acceptance test user\", \"email\": \"acceptance@example.com\", \"group\": \"default-default\", \"group_name\": \"Default\", \"id\": \"7209320e-8ecb-42fd-87aa-b782af6042b8\", \"name\": \"\\u8def\\u6f14\\u6d4b\\u8bd5\\u7528\\u6237\", \"photo\": \"\", \"provider\": \"local\", \"quota\": false, \"role\": \"user\", \"role_name\": \"User\", \"secondary_groups\": [], \"uid\": \"acceptance\", \"username\": \"acceptance\", \"vpn\": {\"iptables\": [], \"wireguard\": {\"Address\": \"10.0.0.3\", \"AllowedIPs\": \"10.2.0.0/16\", \"extra_client_nets\": null, \"keys\": {\"private\": \"AL1CkyO6GLie11oAAxl7G1Yl7JOa2YYLewQyprnfHkg=\", \"public\": \"tjgqxxTcFJiB5b6yX+58Q9FLDxWzJM3sUcl8v3zWQTk=\"}}}, \"used\": {\"desktops\": 0, \"templates\": 0, \"isos\": 0, \"total_size\": 0.0, \"media_size\":"
+    },
+    {
+      "test": "test_user_wrong_password",
+      "method": "POST",
+      "path": "/authentication/login",
+      "status": 401,
+      "body": "login: invalid credentials"
+    },
+    {
+      "test": "update_user",
+      "method": "PUT",
+      "path": "/api/v3/admin/user/7209320e-8ecb-42fd-87aa-b782af6042b8",
+      "status": 200,
+      "body": "{}"
+    },
+    {
+      "test": "toggle_user_active",
+      "method": "PUT",
+      "path": "/api/v3/admin/user/7209320e-8ecb-42fd-87aa-b782af6042b8",
+      "status": 200,
+      "body": "{}"
+    },
+    {
+      "test": "disabled_user_login",
+      "method": "POST",
+      "path": "/authentication/login",
+      "status": 403,
+      "body": "disabled user"
+    },
+    {
+      "test": "reenable_user",
+      "method": "PUT",
+      "path": "/api/v3/admin/user/7209320e-8ecb-42fd-87aa-b782af6042b8",
+      "status": 200,
+      "body": "{}"
+    },
+    {
+      "test": "reenabled_user_login",
+      "method": "POST",
+      "path": "/authentication/login",
+      "status": 200,
+      "body": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTgzOTY1ODQsImlzcyI6ImlzYXJkLWF1dGhlbnRpY2F0aW9uIiwia2lkIjoiaXNhcmR2ZGkiLCJkYXRhIjp7InByb3ZpZGVyIjoibG9jYWwiLCJ1c2VyX2lkIjoiNzIwOTMyMGUtOGVjYi00MmZkLTg3YWEtYjc4MmFmNjA0MmI4Iiwicm9sZV9pZCI6InVzZXIiLCJjYXRlZ29yeV9pZCI6ImRlZmF1bHQiLCJncm91cF9pZCI6ImRlZmF1bHQtZGVmYXVsdCIsIm5hbWUiOiLot6_mvJTmtYvor5XnlKjmiLco5bey5pu05pawKSJ9fQ.gi7KiX0xrN5rPgsuKbS_NSX2T18vsyYq3Np8eOxp47A"
+    }
+  ],
+  "user_id": "7209320e-8ecb-42fd-87aa-b782af6042b8"
+}

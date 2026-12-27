@@ -1,0 +1,18 @@
+{
+  "delete_desktop_from_template": {
+    "status": 200,
+    "body": "{}"
+  },
+  "delete_test_user": {
+    "status": 200,
+    "body": "{}"
+  },
+  "/api/v3/user/vpn/wireguard/linux": {
+    "status": 500,
+    "body": "{\"data\":\"\",\"debug\":\"----------- DEBUG START -------------\\n\\rNoneType: None\\n----------- DEBUG STOP  -------------\",\"description\":\"Unable to process vpn file\",\"description_code\":\"unable_to_process_vpnfile\",\"error\":\"internal_server\",\"function\":\"isardVpn.py:130:vpn_data\",\"function_call\":\"UsersView.py:"
+  },
+  "/api/v3/user/vpn/openvpn/linux": {
+    "status": 500,
+    "body": "{\"data\":\"\",\"debug\":\"----------- DEBUG START -------------\\n\\rNoneType: None\\n----------- DEBUG STOP  -------------\",\"description\":\"Unable to process vpn file\",\"description_code\":\"unable_to_process_vpnfile\",\"error\":\"internal_server\",\"function\":\"isardVpn.py:130:vpn_data\",\"function_call\":\"UsersView.py:"
+  }
+}
