@@ -26,8 +26,8 @@ flavour = os.environ.get("FLAVOUR", False)
 ## all-in-one, hypervisor, hypervisor-standalone
 if str(flavour) == "all-in-one" or not flavour:
     hostname = "isard-hypervisor"
-    static_url = os.environ.get("DOMAIN")
-    video_domain = os.environ.get("DOMAIN")
+    static_url = os.environ.get("VIEWER_STATIC_URL") or os.environ.get("DOMAIN")
+    video_domain = os.environ.get("VIEWER_PROXY_VIDEO") or os.environ.get("DOMAIN")
     proxy_hyper_url = "isard-hypervisor"
 if str(flavour) == "hypervisor":
     hostname = os.environ.get("DOMAIN")

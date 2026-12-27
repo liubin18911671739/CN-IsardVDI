@@ -12,6 +12,8 @@ services:
       isard-network:
         ipv4_address: ${DOCKER_NET:-172.31.255}.10
     volumes:
+      - ${BUILD_ROOT_PATH}/api/src/api/libv2/isardViewer.py:/api/api/libv2/isardViewer.py:ro
+      - ${BUILD_ROOT_PATH}/api/src/api/views/TemplatesView.py:/api/api/views/TemplatesView.py:ro
       - /opt/isard/sshkeys/:/sshkeys:rw
       - /opt/isard/certs/viewers:/viewers:ro
       - /opt/isard/assets/img/desktops:/api/api/static/assets/img/desktops:rw

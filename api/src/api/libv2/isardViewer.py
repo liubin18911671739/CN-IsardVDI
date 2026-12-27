@@ -218,7 +218,7 @@ class isardViewer:
                 json.dumps({"web_viewer": data}).encode("utf-8")
             ).decode("utf-8")
             if os.environ.get("DIRECTVIEWER_MODE") == "url":
-                viewer = viewer_url + "/viewer/noVNC?cookie=" + cookie
+                viewer = viewer_url + "/viewer/noVNC/?cookie=" + cookie
             else:
                 viewer = viewer_url + "/viewer/noVNC/"
             urlp = (

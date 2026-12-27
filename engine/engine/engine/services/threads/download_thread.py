@@ -276,6 +276,7 @@ class DownloadThread(threading.Thread, object):
             ]
 
             line = ""
+            d_progress = {"total": "0", "received": "0"}
 
             while rc is None:
 
@@ -364,6 +365,13 @@ class DownloadThread(threading.Thread, object):
                 update_domain_status("Updating", self.id, detail="downloaded disk")
             else:
                 update_table_field(self.table, self.id, "path_downloaded", self.path)
+                try:
+                    total_bytes = hf.parse_size(d_progress["total"] + "iB")
+                except Exception:
+                    try:
+                        total_bytes = int(float(d_progress.get("total") or 0))
+                    except Exception:
+                        total_bytes = 0
                 update_table_dict(
                     self.table,
                     self.id,
@@ -372,7 +380,7 @@ class DownloadThread(threading.Thread, object):
                         "progress": {
                             "received": d_progress["total"],
                             "total_percent": 100,
-                            "total_bytes": hf.parse_size(d_progress["total"] + "iB"),
+                            "total_bytes": total_bytes,
                         },
                     },
                 )
@@ -646,6 +654,7 @@ class DownloadChangesThread(threading.Thread):
                     dict_changes = {
                         "id": id_media,
                         "table": "media",
+                        "kind": dict_media["kind"],
                         "path": dict_media["path"],
                         "hypervisors_pools": dict_media["hypervisors_pools"],
                     }

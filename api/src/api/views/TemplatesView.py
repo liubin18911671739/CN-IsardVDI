@@ -84,7 +84,7 @@ def api_v3_template_new(payload):
     )
 
     return (
-        json.dumps({"id": data["id"]}),
+        json.dumps({"id": data["template_id"]}),
         200,
         {"Content-Type": "application/json"},
     )
