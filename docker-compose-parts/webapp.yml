@@ -12,7 +12,11 @@ services:
       isard-network:
         ipv4_address: ${DOCKER_NET:-172.31.255}.26
     volumes:
+      - ${BUILD_ROOT_PATH}/webapp/webapp/webapp/lib/isardUpdates.py:/isard/webapp/lib/isardUpdates.py:ro
       - /etc/timezone:/etc/timezone:ro
       - /etc/localtime:/etc/localtime:ro
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO /dev/null http://127.0.0.1:5000/isard-admin/healthcheck"]
+      interval: 10s
     env_file:
       - .env

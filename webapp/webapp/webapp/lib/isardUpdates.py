@@ -46,7 +46,6 @@ class Updates(object):
 
     def updateFromWeb(self):
 
-        self.web = {}
         self.kinds = [
             "media",
             "domains",
@@ -54,6 +53,11 @@ class Updates(object):
             "videos",
             "viewers",
         ]
+        self.web = {k: False for k in self.kinds}
+        if not self.url or not self.is_conected():
+            # Repository server unavailable: keep local resources working and
+            # avoid logging a connection error for every resource kind.
+            return
         failed = 0
         for k in self.kinds:
             self.web[k] = self.getKind(kind=k)

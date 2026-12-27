@@ -26,6 +26,19 @@ metrics:
           scrape_timeout: 30s
       remote_write:
         - url: ${PROMETHEUS_ADDRESS}/api/v1/write
+    - name: agent-rethinkdb
+      scrape_configs:
+        - job_name: rethinkdb
+          static_configs:
+            - targets: ['isard-stats-rethinkdb:9055']
+              labels:
+                domain: ${DOMAIN}
+          metric_relabel_configs:
+            - source_labels: [ __name__ ]
+              target_label: __name__
+              replacement: rethinkdb_$1
+      remote_write:
+        - url: ${PROMETHEUS_ADDRESS}/api/v1/write
 
 logs:
   configs:
@@ -63,6 +76,10 @@ logs:
                 container_name:
                 image_id:
                 container_id:
+            - match:
+                selector: '{container_name!~"isard-.*"}'
+                action: drop
+                drop_counter_reason: non_isard_container
             - static_labels:
                 domain: ${DOMAIN}
             - output:
