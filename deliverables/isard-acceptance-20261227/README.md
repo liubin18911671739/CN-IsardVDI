@@ -3,7 +3,8 @@
 - **验收日期**：2026-12-27
 - **部署环境**：`server@100.75.203.102`（Ubuntu 22.04，24 核，125 GiB 内存，KVM）
 - **部署方式**：Docker Compose `all-in-one` / `production`
-- **访问地址**：https://server-thinkstation-p360-tower.tailf55364.ts.net:19443/
+- **公网访问地址（Tailscale Funnel 443）**：https://server-thinkstation-p360-tower.tailf55364.ts.net/
+- **内网直达地址（可选）**：https://server-thinkstation-p360-tower.tailf55364.ts.net:19443/
 - **管理员账号**：`admin` / `CnVdi@2026#Srv102`
 
 ## 交付目录
@@ -17,6 +18,7 @@
 | `05-user-guide/` | 管理员使用手册、用户使用手册、部署运维手册 |
 | `06-ppt/` | 汇报 PPT 及 PDF 版本 |
 | `07-appendix/` | 环境信息、配置与端口说明、复现步骤、已知问题截图 |
+| `02-test-report/公网访问测试记录.md` | Tailscale Funnel 公网访问验证 |
 
 ## 验收结果概览
 

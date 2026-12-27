@@ -1,0 +1,29 @@
+=== DATE ===
+2026年 12月 27日 星期日 23:14:41 CST
+=== FUNNEL STATUS ===
+
+# Funnel on:
+#     - https://server-thinkstation-p360-tower.tailf55364.ts.net:8443
+#     - https://server-thinkstation-p360-tower.tailf55364.ts.net:10000
+#     - https://server-thinkstation-p360-tower.tailf55364.ts.net
+
+https://server-thinkstation-p360-tower.tailf55364.ts.net:10000 (Funnel on)
+|-- / proxy http://127.0.0.1:18097
+
+https://server-thinkstation-p360-tower.tailf55364.ts.net (Funnel on)
+|-- /                  proxy https+insecure://127.0.0.1:19443
+|-- /qa                proxy http://127.0.0.1:8095
+|-- /license           proxy http://127.0.0.1:8787
+|-- /campus-collection proxy http://100.75.203.102:18501/campus-collection
+
+https://server-thinkstation-p360-tower.tailf55364.ts.net:8100 (tailnet only)
+|-- / proxy http://127.0.0.1:8100
+
+https://server-thinkstation-p360-tower.tailf55364.ts.net:8443 (Funnel on)
+|-- / proxy http://127.0.0.1:3100
+
+=== PORT 443 LISTEN ===
+LISTEN 0      100                                 127.0.0.1:44303      0.0.0.0:*    users:(("python",pid=381860,fd=30))                           
+LISTEN 0      100                                 127.0.0.1:44389      0.0.0.0:*    users:(("python",pid=381029,fd=25))                           
+LISTEN 0      4096                100.75.203.102%tailscale0:443        0.0.0.0:*                                                                  
+LISTEN 0      4096   [fd7a:115c:a1e0::283b:cb66]%tailscale0:443           [::]:*                                                                  
