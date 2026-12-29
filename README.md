@@ -132,6 +132,22 @@ websockify/            WebSocket 到 TCP 代理
 
 项目历史上发布过 CN-IsardVDI ISO 和 Docker 镜像资源。外部下载地址、账号和密码可能随版本变化，部署时应以实际配置和发布说明为准，不应将 README 中的示例凭据用于生产环境。
 
+## 演示环境与账号
+
+当前公网演示环境：
+
+- 登录入口：https://server-thinkstation-p360-tower.tailf55364.ts.net/login
+- Demo 大厅：https://cyc.yiyun.chat:8443/demo/
+- IsardVDI 说明页：https://cyc.yiyun.chat:8443/demo/isardvdi/
+
+| 用途 | 账号 | 密码 | 说明 |
+| --- | --- | --- | --- |
+| 管理员 | `admin` | `CnVdi@2026#Srv102` | 平台管理 |
+| 体验账号 | `demo` | `Demo@1234` | 含 `demo-desktop`，可打开 noVNC 查看器 |
+| 测试账号 | `test` | `Test@1234` | 含 `test-desktop`，用于功能测试 |
+
+> 以上账号仅用于当前演示部署，生产环境请更换密码并限制权限。
+
 ## 许可与来源
 
 本项目是基于 [IsardVDI](https://github.com/isard-vdi/isard) 改造的中文云桌面平台，属于衍生作品，因此沿用上游的 **GNU AGPL-3.0** 许可（见 `LICENSE`）。
