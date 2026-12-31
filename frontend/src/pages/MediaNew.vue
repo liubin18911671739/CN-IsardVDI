@@ -154,7 +154,9 @@ import { ref, onUnmounted, computed } from '@vue/composition-api'
 import { required, minLength, maxLength, url } from '@vuelidate/validators'
 import { map } from 'lodash'
 import i18n from '@/i18n'
-const inputFormat = value => /^[-_àèìòùáéíóúñçÀÈÌÒÙÁÉÍÓÚÑÇ .a-zA-Z0-9]+$/.test(value)
+import { isValidName } from '@/utils/validationUtils'
+
+const inputFormat = isValidName
 
 export default {
   components: {

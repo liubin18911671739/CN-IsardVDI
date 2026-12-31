@@ -149,7 +149,10 @@ def _parse_string(txt):
     if type(txt) is not str:
         txt = txt.decode("utf-8")
     # locale.setlocale(locale.LC_ALL, 'ca_ES')
-    prog = re.compile("[-_àèìòùáéíóúñçÀÈÌÒÙÁÉÍÓÚÑÇ .a-zA-Z0-9]+$")
+    prog = re.compile(
+        "[-_àèìòùáéíóúñçÀÈÌÒÙÁÉÍÓÚÑÇ .a-zA-Z0-9"
+        "\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]+$"
+    )
     if not prog.match(txt):
         raise Error(
             "internal_server",

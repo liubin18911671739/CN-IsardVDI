@@ -64,7 +64,9 @@ import { computed } from '@vue/composition-api'
 import useVuelidate from '@vuelidate/core'
 import { required, minLength, sameAs } from '@vuelidate/validators'
 
-const inputFormat = value => /^[-_àèìòùáéíóúñçÀÈÌÒÙÁÉÍÓÚÑÇ .a-zA-Z0-9]+$/.test(value)
+import { isValidName } from '@/utils/validationUtils'
+
+const inputFormat = isValidName
 
 export default {
   setup (_, context) {

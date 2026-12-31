@@ -12,6 +12,7 @@ WORKDIR /isard-frontend
 
 
 RUN apk add python3 make g++
+ENV YARN_IGNORE_ENGINES=1
 RUN yarn
 RUN npx browserslist@latest --update-db
 RUN yarn build

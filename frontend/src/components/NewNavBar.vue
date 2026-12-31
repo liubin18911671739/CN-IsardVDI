@@ -210,6 +210,7 @@
 <script>
 import { mapActions, mapGetters } from 'vuex'
 import Logo from '@/components/Logo.vue'
+import { getViewerGuideUrl } from '@/utils/docsUtils'
 
 export default {
   components: {
@@ -235,11 +236,7 @@ export default {
       this.$store.dispatch('navigate', 'Planning')
     },
     goToViewersGuide () {
-      if (localStorage.language === 'ch') {
-        return 'http://cycloud.link'
-      } else {
-        return 'http://cycloud.link/cecdvdi'
-      }
+      return getViewerGuideUrl(this.getConfig.documentationUrl, localStorage.language)
     }
   }
 }

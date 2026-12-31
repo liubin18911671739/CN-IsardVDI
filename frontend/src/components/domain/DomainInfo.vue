@@ -61,9 +61,9 @@
 import { computed } from '@vue/composition-api'
 import useVuelidate from '@vuelidate/core'
 import { required, maxLength, minLength } from '@vuelidate/validators'
+import { isValidName } from '@/utils/validationUtils'
 
-// const inputFormat = helpers.regex('inputFormat', /^1(3|4|5|7|8)\d{9}$/) // /^\D*7(\D*\d){12}\D*$'
-const inputFormat = value => /^[-_àèìòùáéíóúñçÀÈÌÒÙÁÉÍÓÚÑÇ .a-zA-Z0-9]+$/.test(value)
+const inputFormat = isValidName
 
 export default {
   setup (props, context) {

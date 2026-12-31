@@ -126,8 +126,9 @@ import useVuelidate from '@vuelidate/core'
 import { required, maxLength, minLength } from '@vuelidate/validators'
 import AllowedForm from '@/components/AllowedForm.vue'
 import { map } from 'lodash'
+import { isValidName } from '@/utils/validationUtils'
 
-const inputFormat = value => /^[-_àèìòùáéíóúñçÀÈÌÒÙÁÉÍÓÚÑÇ .a-zA-Z0-9]+$/.test(value)
+const inputFormat = isValidName
 
 export default {
   components: {
